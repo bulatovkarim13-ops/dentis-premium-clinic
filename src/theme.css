@@ -1,0 +1,19 @@
+:root {
+  --ink: #102f4c;
+  --teal: #167a78;
+  --deep: #075d62;
+  --text: #435867;
+  --muted: #526977;
+  --rule: #d3dfe2;
+  --paper: #fdfefd;
+  --mist: #ecf5f6;
+  --ice: #dfedf6;
+  --cream: #f7f6f1;
+  --body: 'Manrope Variable', Arial, sans-serif;
+  --accent: 'Cormorant Garamond', 'Times New Roman', serif;
+  --gutter: clamp(24px, 6.15vw, 128px);
+  --width: min(1540px, 100% - var(--gutter) * 2);
+  --space: clamp(80px, 8.4vw, 160px);
+  --bar: clamp(80px, 6.3vw, 106px);
+  --ease: cubic-bezier(.2,.72,.28,1);
+}
